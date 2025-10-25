@@ -1,0 +1,12 @@
+Package: hsv4opencv
+Title: Visualize and Convert HSV Ranges for OpenCV Color Detection
+Version: 0.0.0.9000
+Authors@R: 
+     person("JK", "Kim", , "kimjk@agronomy4future.com", role = c("aut", "cre"))
+Description: Provides utilities to visualize HSV color ranges used in OpenCV image processing. 
+    Includes tools to convert HSV values between OpenCV and R conventions, 
+    display color samples, and assist in selecting thresholds for color segmentation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
